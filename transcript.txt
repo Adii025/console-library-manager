@@ -1,0 +1,51 @@
+
+1 Add  2 List  3 Search  4 Borrow  5 Return  6 Save  7 Load  8 Exit
+Choice: 1
+ID: 1
+Title: Java Basics
+Added.
+
+1 Add  2 List  3 Search  4 Borrow  5 Return  6 Save  7 Load  8 Exit
+Choice: 1
+ID: 1
+Title: Copy
+Error: Duplicate ID: 1
+
+1 Add  2 List  3 Search  4 Borrow  5 Return  6 Save  7 Load  8 Exit
+Choice: 4
+ID: 1
+Borrowed.
+
+1 Add  2 List  3 Search  4 Borrow  5 Return  6 Save  7 Load  8 Exit
+Choice: 4
+ID: 1
+Error: Book is already borrowed
+
+1 Add  2 List  3 Search  4 Borrow  5 Return  6 Save  7 Load  8 Exit
+Choice: 3
+Search term: JAVA
+1 | Java Basics | BORROWED
+
+1 Add  2 List  3 Search  4 Borrow  5 Return  6 Save  7 Load  8 Exit
+Choice: 5
+ID: 1
+Returned.
+
+1 Add  2 List  3 Search  4 Borrow  5 Return  6 Save  7 Load  8 Exit
+Choice: 5
+ID: 9
+Error: Unknown ID: 9
+
+1 Add  2 List  3 Search  4 Borrow  5 Return  6 Save  7 Load  8 Exit
+Choice: 6
+File path: books.tsv
+Saved.
+
+1 Add  2 List  3 Search  4 Borrow  5 Return  6 Save  7 Load  8 Exit
+Choice: 6
+File path: books.tsv
+Error: file already exists, not overwritten: books.tsv
+
+1 Add  2 List  3 Search  4 Borrow  5 Return  6 Save  7 Load  8 Exit
+Choice: 8
+Goodbye.

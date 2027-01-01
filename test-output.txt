@@ -1,0 +1,44 @@
+PASS 1: two books added
+PASS 2: title trimmed
+PASS 3: duplicate ID rejected
+PASS 4: duplicate preserves book
+PASS 5: ID 0 rejected
+PASS 6: negative ID rejected
+PASS 7: invalid title rejected
+PASS 8: invalid title rejected
+PASS 9: invalid title rejected
+PASS 10: invalid title rejected
+PASS 11: invalid title rejected
+PASS 12: invalid title rejected
+PASS 13: invalid title rejected
+PASS 14: invalid title rejected
+PASS 15: rejected adds change nothing
+PASS 16: max ID, 120-unit title, repeated title accepted
+PASS 17: absent borrow rejected
+PASS 18: absent return rejected
+PASS 19: borrow works
+PASS 20: second borrow rejected
+PASS 21: state kept after rejected borrow
+PASS 22: return works
+PASS 23: second return rejected
+PASS 24: search ignores case and outer spaces
+PASS 25: search with no match
+PASS 26: blank search rejected
+PASS 27: round trip keeps order, titles and status
+PASS 28: existing target rejected
+PASS 29: existing file unchanged
+PASS 30: missing file rejected
+PASS 31: malformed row reports line 2
+PASS 32: malformed row reports line 2
+PASS 33: malformed row reports line 2
+PASS 34: malformed row reports line 2
+PASS 35: malformed row reports line 2
+PASS 36: malformed row reports line 2
+PASS 37: malformed row reports line 2
+PASS 38: invalid UTF-8 rejected
+PASS 39: menu keeps library after failed load
+PASS 40: menu load and search
+PASS 41: menu recovers from bad input
+PASS 42: EOF at menu
+PASS 43: EOF inside add
+All self-tests passed: 43
